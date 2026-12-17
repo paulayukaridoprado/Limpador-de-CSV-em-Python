@@ -1,0 +1,2 @@
+New-Item -ItemType File -Path "data/raw/.gitkeep" -Force
+New-Item -ItemType File -Path "data/processed/.gitkeep" -Force
